@@ -405,7 +405,7 @@ const pen = (fn, lbl = 'Editar') => `<button class="ib" aria-label="${lbl}" titl
 const ring = (p, c, t) => `<div class="ring" style="--p:${p};--c:${c}"><b>${t}</b></div>`;
 const nivelCor = n => `var(--${n === 'neu' ? 'tx-2' : n})`;
 const vazio = (icn, t, d, acao = '') => `<div class="card empty"><div class="ic">${ic(icn, 26)}</div><h3>${t}</h3><p class="mu" style="margin:6px 0 16px">${d}</p><div class="row wrap" style="justify-content:center">${acao}</div></div>`;
-const marca = () => `<img class="marca" src="/icon.svg" alt="">`;
+const marca = () => `<img class="marca" src="/icons/favicon-192.png" alt="">`;
 const ctaImportar = `<a class="btn pr" href="#/atualizar">${ic('up')} Enviar plano de ensino</a>`;
 
 // ================= Telas =================
